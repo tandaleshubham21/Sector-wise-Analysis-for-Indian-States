@@ -3,6 +3,8 @@
 # 🇮🇳 District-Level Economic Analytics
 **SQL · Tableau · Business Intelligence**
 
+**Portfolio owner & maintainer: [Shubham Tandale](https://github.com/tandaleshubham21)**
+
 [![SQL](https://img.shields.io/badge/SQL-Data%20Analysis-336791?style=flat-square)](SQL%20Queries/)
 [![Tableau](https://img.shields.io/badge/Tableau-Visualization-E97627?style=flat-square&logo=tableau)](sectoral%20analysis_v2025.3.twbx)
 [![CI](https://github.com/tandaleshubham21/Sector-wise-Analysis-for-Indian-States/actions/workflows/ci.yml/badge.svg)](https://github.com/tandaleshubham21/Sector-wise-Analysis-for-Indian-States/actions)
@@ -57,4 +59,4 @@ Next: document source-data provenance and database setup, publish an accessible 
 
 ---
 
-**Shubham Tandale** · [More analytics projects](https://github.com/tandaleshubham21) · [MIT License](LICENSE)
+**Maintained by Shubham Tandale** · [More analytics projects](https://github.com/tandaleshubham21) · [MIT License](LICENSE)
