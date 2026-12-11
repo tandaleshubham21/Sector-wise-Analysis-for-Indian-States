@@ -53,7 +53,7 @@ Download the workbook and open it in a compatible Tableau version. Download the 
 ## Quality & reproducibility
 The [GitHub Actions workflows](.github/workflows/) support automated repository validation and timestamp maintenance. Successful file validation does not independently establish the accuracy of economic findings.
 
-**Last automated validation:** <!-- LAST_VALIDATED: -->**2026-12-11 08:06:06 UTC** <!-- /LAST_VALIDATED -->
+**Last automated validation:** <!-- LAST_VALIDATED: -->**2026-12-11 08:34:23 UTC** <!-- /LAST_VALIDATED -->
 
 Next: document source-data provenance and database setup, publish an accessible Tableau demo, and improve reproducibility.
 
