@@ -1,157 +1,60 @@
-# Sector-wise-Analysis-for-Indian-States
-
 <div align="center">
 
-# 📊 District-wise Sectoral Economic Analysis of Indian States
+# 🇮🇳 District-Level Economic Analytics
+**SQL · Tableau · Business Intelligence**
 
-**Advanced SQL + Tableau Project**
-
+[![SQL](https://img.shields.io/badge/SQL-Data%20Analysis-336791?style=flat-square)](SQL%20Queries/)
+[![Tableau](https://img.shields.io/badge/Tableau-Visualization-E97627?style=flat-square&logo=tableau)](sectoral%20analysis_v2025.3.twbx)
 [![CI](https://github.com/tandaleshubham21/Sector-wise-Analysis-for-Indian-States/actions/workflows/ci.yml/badge.svg)](https://github.com/tandaleshubham21/Sector-wise-Analysis-for-Indian-States/actions)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Made with SQL](https://img.shields.io/badge/Made%20with-SQL-blue?logo=sqlite)](https://www.sqlite.org/)
-[![Tableau](https://img.shields.io/badge/Tableau-Dashboard-orange?logo=tableau)](https://www.tableau.com/)
+[![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square)](LICENSE)
 
-**Analyze • Visualize • Insight**
+[Project showcase](PROJECT_SHOWCASE.md) · [SQL queries](SQL%20Queries/) · [Tableau workbook](sectoral%20analysis_v2025.3.twbx)
 
 </div>
 
----
+## Business question
+Where is economic activity concentrated, how does the sector mix differ between districts, and which regions warrant deeper investigation? This historical project compares primary, secondary and tertiary sector contributions and per-capita measures across Indian states and districts.
 
-## 📌 Project Overview
+## Analytical capabilities
 
-This project performs **comprehensive district-level sectoral analysis** across multiple Indian states using advanced SQL techniques. It examines the contribution of **Primary, Secondary, and Tertiary** sectors using both constant and current prices.
+| Skill | Application |
+| --- | --- |
+| Advanced SQL | Aggregation, joins, subqueries and ranking |
+| Window functions | RANK, LAG and cumulative measures |
+| Time series | Comparing sector performance over 2007–2013 |
+| Tableau | Maps, sector comparisons and income trends |
+| GitHub Actions | Automated repository validation |
 
-### What makes this project special?
-- Deep district-level granularity across 20+ states
-- Time-series analysis from 2007–2013
-- Rich visualization through interactive Tableau dashboard
-- Real-world economic insights with practical business value
+## Key findings
+The original project analysis reports:
+- Strong tertiary-sector activity in districts such as Thane, Pune and Nagpur.
+- Higher primary-sector dependence in Osmanabad, Beed and Parbhani.
+- Pune and Thane as major contributors in the Maharashtra comparison.
+- Substantial differences in per-capita measures across districts.
 
----
+These are historical observations rather than current forecasts. Constant-price and current-price figures should be interpreted separately.
 
-## 📊 Interactive Tableau Dashboard
+## Explore the analysis
 
-<div align="center">
+| Artifact | Purpose |
+| --- | --- |
+| [SQL Queries](SQL%20Queries/) | Analytical queries |
+| [Main SQL script](project%20code.sql) | Core analysis |
+| [Query outputs](Query%20Outputs/) | Saved results |
+| [Tableau packaged workbook](sectoral%20analysis_v2025.3.twbx) | Interactive visualization |
+| [Static dashboard](dashboards/static/index.html) | Browser-based dashboard file |
+| [Project report](Reports/Sectorial%20Analysis%20Report.docx) | Detailed analysis |
+| [Source modules](src/) | Supporting code |
 
-![District-wise sectoral analysis Dashboard](Dashboard.png)
+Download the workbook and open it in a compatible Tableau version. Download the static HTML to explore it locally. Review the SQL dialect and required source tables before executing queries.
 
-**Click to explore the full interactive experience →** `sectoral analysis_v2025.3.twbx`
+## Quality & reproducibility
+The [GitHub Actions workflows](.github/workflows/) support automated repository validation and timestamp maintenance. Successful file validation does not independently establish the accuracy of economic findings.
 
-</div>
+**Last automated validation:** <!-- LAST_VALIDATED: -->**2026-07-16 08:08:20 UTC** <!-- /LAST_VALIDATED -->
 
-### Dashboard Highlights
-| Feature                    | Description                                      |
-|---------------------------|--------------------------------------------------|
-| **Time Series Analysis**  | Track Primary, Secondary & Tertiary growth over years |
-| **Map Visualization**     | Geographic view of economic performance across India    |
-| **Sector Comparison**     | Bar charts comparing districts and states               |
-| **Per Capita Analysis**   | Income trends and disparities visualization             |
-
-> **Tip:** Open the `.twbx` file in **Tableau Desktop** or **Tableau Public** to interact with filters, drill-downs, and dynamic charts.
-
----
-
-## 🎯 Project Objectives
-
-- Perform advanced **SQL-based economic analysis** at district level
-- Identify **sectoral growth trends** and performance leaders
-- Compare **state-wise and district-wise** economic contributions
-- Generate **actionable business & policy insights**
-- Master advanced SQL concepts (Window Functions, Ranking, Time-Series)
-
----
-
-## 🛠 Tools & Technologies
-
-| Category           | Tools Used                          |
-|--------------------|-------------------------------------|
-| **Data Analysis**  | SQL (MySQL / PostgreSQL)            |
-| **Visualization**  | **Tableau**                         |
-| **Automation**     | **GitHub Actions** (CI/CD)          |
-| **Database Tool**  | DBeaver                             |
-| **Version Control**| Git + GitHub                        |
+Next: document source-data provenance and database setup, publish an accessible Tableau demo, and improve reproducibility.
 
 ---
 
-## 📂 Repository Structure
-
-```bash
-Sector-wise-Analysis-for-Indian-States/
-├── .github/workflows/
-│   ├── ci.yml                    # Project validation CI
-│   └── update-readme.yml         # Auto-updates this README
-├── Dataset/
-│   └── Sectorial Analysis        # Source data
-├── Query Outputs/                # 20 pre-computed query results (Q1–Q20)
-├── SQL Queries/                  # All analysis queries
-├── project code.sql              # Main working queries
-├── sectoral analysis_v2025.3.twbx # Tableau Dashboard
-├── Dashboard.png                 # Dashboard preview image
-├── Reports/
-│   └── Sectorial Analysis Report.docx
-├── LICENSE
-├── .gitignore
-└── README.md
-```
-
----
-
-## 📊 Advanced SQL Concepts Mastered
-
-- ✅ Filtering, Aggregation & GROUP BY
-- ✅ **Window Functions** (RANK(), LAG(), Cumulative SUM)
-- ✅ Subqueries & Complex Joins
-- ✅ **Time-Series Analysis**
-- ✅ Ranking & Ordering with PARTITION BY
-
----
-
-## 📈 Key Insights & Findings
-
-| Insight | Details |
-|---------|---------|
-| **Tertiary Sector Dominance** | Strong in developed districts like **Thane, Pune, Nagpur** |
-| **Primary Sector Dependence** | Higher in districts like **Osmanabad, Beed, Parbhani** |
-| **Top Performers**            | **Pune** and **Thane** consistently lead in total economic contribution |
-| **Per Capita Variation**      | Significant differences across Maharashtra districts |
-
----
-
-## ⚙️ Automation with GitHub Actions
-
-This repository uses **GitHub Actions** for continuous quality assurance and maintenance:
-
-- ✅ Validates all Query Output files and core project files
-- ✅ Ensures Tableau dashboard file is present
-- ✅ **Auto-updates this README** with the last successful validation time
-- ✅ Runs automatically on push & pull requests
-- ✅ Supports manual triggering from the Actions tab
-
-**Last Automated Validation:** <!-- LAST_VALIDATED: -->**2026-07-16 08:08:20 UTC** <!-- /LAST_VALIDATED -->
-
-**→ [View Workflow Runs](https://github.com/tandaleshubham21/Sector-wise-Analysis-for-Indian-States/actions)**
-
----
-
-## 🚀 Future Roadmap
-
-- [ ] Publish interactive dashboard to **Tableau Public**
-- [ ] Add **Python predictive analytics** layer
-- [ ] Create **Power BI** version of dashboard
-- [ ] Build automated reporting pipeline
-- [ ] Expand GitHub Actions for dynamic query regeneration
-
----
-
-## 📬 Contact & Credits
-
-**Project Author:** Shubham Kailas Tandale  
-**Built with ❤️ using SQL + Tableau**
-
----
-
-<div align="center">
-
-**⭐ If you found this project helpful, consider giving it a star!**
-
-</div>
+**Shubham Tandale** · [More analytics projects](https://github.com/tandaleshubham21) · [MIT License](LICENSE)
